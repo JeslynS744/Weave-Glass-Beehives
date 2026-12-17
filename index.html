@@ -2727,7 +2727,13 @@
         sound.init();
         btn.setPointerCapture(e.pointerId);
 };
-        const up = (e) => { e.preventDefault(); keys[dir] = false; };
+        const up = (e) => {
+        e.preventDefault();
+        keys[dir] = false;
+        if (btn.hasPointerCapture(e.pointerId)) {
+        btn.releasePointerCapture(e.pointerId);
+  }
+};
         btn.addEventListener('pointerdown', down);
         btn.addEventListener('pointerup', up);
         btn.addEventListener('pointercancel', up);
