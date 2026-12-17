@@ -1097,7 +1097,7 @@
         try {
           const prev = loadBestScore();
           if (score > prev) {
-            localStorage.setItem(STORAGE_KEY, String(score));
+            localStorage.setItem(STORAGE_KEY, String(Math.floor(Math.max(0, score))));
             return score;
           }
           return prev;
