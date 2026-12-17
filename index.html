@@ -477,6 +477,12 @@
     .btn:active {
       transform: translateY(0) scale(0.97);
     }
+    .btn:focus-visible,
+    .hud-btn:focus-visible,
+    .touch-btn:focus-visible {
+    outline: 3px solid var(--cyan-soft);
+    outline-offset: 4px;
+}
 
     .high-score-badge {
       font-family: var(--font-display);
