@@ -1,54 +1,54 @@
-# 🐝 Weave Glass Beehives – The Lost Pollinator
+# 🐝 Weave Glass Beehives
+### The Lost Pollinator 🌼
 
-## About
-A 2D browser-based arcade game where players guide a honeybee through an enchanted glass garden, collect pollen, avoid obstacles, and reach the golden beehive.
+<p align="center">
+  <strong>A Magical 2D Arcade Adventure</strong><br/>
+  Collect pollen • Avoid obstacles • Find the golden hive
+</p>
+
+---
+
+## ✨ Discover the Game
+
+Enter an enchanted glass garden and help a little honeybee find its way home. Explore beautiful environments, overcome moving barriers, and collect golden pollen along the journey.
+
+## 💎 Game Highlights
+
+| Feature | Experience |
+|---|---|
+| 🐝 Bee Movement | Interactive directional controls |
+| 🌿 Two Levels | Increasing gameplay challenges |
+| 💎 Glass Barriers | Moving obstacles |
+| 🌼 Golden Pollen | Collectible rewards |
+| ❤️ Lives System | Survive the journey |
+| 🏆 Score System | Track your performance |
+| 🎨 Animation | Living garden environment |
+| 🔊 Sound Effects | Synthesized game audio |
+| 📱 Mobile Controls | Touch-based movement |
+
+## 🎮 Controls
+
+- **W / A / S / D** – Move the bee
+- **Arrow Keys** – Move in four directions
+- **P / Esc** – Pause or resume
+- **R** – Restart
+- **Mobile Touch Controls** – Move the bee
 
 ## 🛠️ Technologies
-| Technology | Purpose |
-|---|---|
-| HTML5 | Game structure |
-| CSS3 | Styling and layout |
-| JavaScript | Game logic |
-| HTML Canvas | Game rendering |
-| Web Audio API | Sound effects |
-| LocalStorage | High-score storage |
 
-## ✨ Features
-- Interactive honeybee movement
-- Two challenging levels
-- Moving glass barriers
-- Golden pollen collection
-- Score and lives tracking
-- Animated environment
-- Sound effects and mute option
-- Pause and restart functionality
-- High-score saving
-- Keyboard and mobile touch controls
+HTML5 · CSS3 · JavaScript · Canvas API · Web Audio API · LocalStorage
 
-## 🚀 Installation and Setup
-No additional packages or installations are required.
+## 🚀 Play the Game
 
-1. Clone or download this repository.
-2. Extract the project files if downloaded as a ZIP.
-3. Open the project folder.
-4. Locate `index.html`.
-5. Open it using a modern web browser.
+1. Open the repository.
+2. Open `index.html` in a modern browser.
+3. Click **Start Adventure**.
+4. Begin your journey!
 
-## 🎮 Game Controls
-- W / A / S / D – Movement
-- Arrow Keys – Movement
-- P / Esc – Pause or Resume
-- R – Restart
-- Mobile touch buttons – Movement
+---
 
-## 📂 Project Structure
-```text
-Weave-Glass-Beehives/
-└── index.html
-```
+<p align="center">
+  <strong>Every little wingbeat brings the bee closer to home. 🐝</strong>
+</p>
 
-## 🌐 Platform
-Browser-based game compatible with modern web browsers.
-
-## 👩‍💻 Author
-Karunya Vijay
+**Developed by Karunya Vijay**
