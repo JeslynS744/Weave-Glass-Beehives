@@ -2721,7 +2721,12 @@
       // Touch D-Pad bindings
       document.querySelectorAll('.touch-btn').forEach((btn) => {
         const dir = btn.dataset.dir;
-        const down = (e) => { e.preventDefault(); keys[dir] = true; sound.init(); };
+        const down = (e) => {
+        e.preventDefault();
+        keys[dir] = true;
+        sound.init();
+        btn.setPointerCapture(e.pointerId);
+};
         const up = (e) => { e.preventDefault(); keys[dir] = false; };
         btn.addEventListener('pointerdown', down);
         btn.addEventListener('pointerup', up);
