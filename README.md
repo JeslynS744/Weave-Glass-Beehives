@@ -1,49 +1,54 @@
 # 🐝 Weave Glass Beehives – The Lost Pollinator
 
-## About the Project
-Weave Glass Beehives is a 2D browser-based arcade game where players control a honeybee exploring an enchanted glass garden.
+## About
+A 2D browser-based arcade game where players guide a honeybee through an enchanted glass garden, collect pollen, avoid obstacles, and reach the golden beehive.
 
-The main goal is to collect golden pollen, avoid moving glass barriers, survive the journey, and reach the golden beehive.
+## 🛠️ Technologies
+| Technology | Purpose |
+|---|---|
+| HTML5 | Game structure |
+| CSS3 | Styling and layout |
+| JavaScript | Game logic |
+| HTML Canvas | Game rendering |
+| Web Audio API | Sound effects |
+| LocalStorage | High-score storage |
 
-## 🎯 Project Objective
-Create an engaging browser-based arcade experience with interactive movement, animated environments, and challenging obstacles.
-
-## 🕹️ Gameplay
-Players guide a honeybee through two different levels. They must collect pollen, avoid barriers, manage their lives, and try to achieve a high score.
-
-## Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- HTML Canvas
-- Web Audio API
-- LocalStorage
-
-## Game Features
+## ✨ Features
 - Interactive honeybee movement
-- Two challenging game levels
+- Two challenging levels
 - Moving glass barriers
 - Golden pollen collection
 - Score and lives tracking
-- Animated game environment
-- Sound effects with mute option
+- Animated environment
+- Sound effects and mute option
 - Pause and restart functionality
 - High-score saving
 - Keyboard and mobile touch controls
 
-## Controls
-- W / A / S / D or Arrow Keys – Move
-- P or Esc – Pause
+## 🚀 Installation and Setup
+No additional packages or installations are required.
+
+1. Clone or download this repository.
+2. Extract the project files if downloaded as a ZIP.
+3. Open the project folder.
+4. Locate `index.html`.
+5. Open it using a modern web browser.
+
+## 🎮 Game Controls
+- W / A / S / D – Movement
+- Arrow Keys – Movement
+- P / Esc – Pause or Resume
 - R – Restart
+- Mobile touch buttons – Movement
 
-## How to Run
-1. Clone or download the repository.
-2. Open the project folder.
-3. Open `index.html` in a browser.
-4. Click Start Adventure.
+## 📂 Project Structure
+```text
+Weave-Glass-Beehives/
+└── index.html
+```
 
-## Project Structure
-- `index.html` – Complete game implementation.
+## 🌐 Platform
+Browser-based game compatible with modern web browsers.
 
-## Author
+## 👩‍💻 Author
 Karunya Vijay
