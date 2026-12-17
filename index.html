@@ -2670,10 +2670,11 @@
       }
 
       window.addEventListener('keydown', (e) => {
-        if (setKey(e.code, true)) {
-          e.preventDefault();
+        if (e.repeat && ['KeyP', 'Escape', 'KeyR', 'Space', 'Enter'].includes(e.code)) {
           return;
         }
+
+  if (setKey(e.code, true)) {
 
         if (e.code === 'KeyP' || e.code === 'Escape') {
           if (game.state === STATE.PLAYING || game.state === STATE.PAUSED) {
