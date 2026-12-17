@@ -2736,6 +2736,9 @@
 };
         btn.addEventListener('pointerdown', down);
         btn.addEventListener('pointerup', up);
+        btn.addEventListener('lostpointercapture', () => {
+        keys[dir] = false;
+});
         btn.addEventListener('pointercancel', up);
         btn.addEventListener('lostpointercapture', up);
         btn.addEventListener('pointerleave', up);
