@@ -2728,6 +2728,7 @@
         btn.addEventListener('pointercancel', up);
         btn.addEventListener('lostpointercapture', up);
         btn.addEventListener('pointerleave', up);
+        btn.addEventListener('contextmenu', (e) => e.preventDefault());
       });
 
       // Button bindings
