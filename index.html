@@ -1086,7 +1086,8 @@
 
       function loadBestScore() {
         try {
-          return parseInt(localStorage.getItem(STORAGE_KEY) || '0', 10) || 0;
+          const savedScore = parseInt(localStorage.getItem(STORAGE_KEY) || '0', 10);
+          return Number.isFinite(savedScore) ? Math.max(0, savedScore) : 0;
         } catch {
           return 0;
         }
