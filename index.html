@@ -2696,6 +2696,16 @@
         keys.up = keys.down = keys.left = keys.right = false;
       });
 
+      document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+        keys.up = keys.down = keys.left = keys.right = false;
+
+        if (game.state === STATE.PLAYING) {
+            togglePause();
+        }
+    }
+});
+
       // Touch D-Pad bindings
       document.querySelectorAll('.touch-btn').forEach((btn) => {
         const dir = btn.dataset.dir;
